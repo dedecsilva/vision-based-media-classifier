@@ -1,0 +1,12 @@
+﻿.env
+__pycache__/
+venv/
+.venv/
+.vscode/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.mov
+*.db
